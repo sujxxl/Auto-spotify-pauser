@@ -30,3 +30,20 @@ You'll need **Python 3** to run this script. Make sure it's installed on your sy
     ```
 
 The script will now run in the background. To stop it, simply go back to the terminal where it's running and press **`Ctrl+C`**.
+
+---
+
+### **How to Run on Startup**
+
+To automatically run this script when you log in, follow the instructions for windows.
+
+#### **On Windows**
+
+1.  Press the **Windows key + R** to open the Run dialog.
+2.  Type `shell:startup` and press Enter. This will open your Startup folder.
+3.  Right-click in the folder, select **New > Shortcut**.
+4.  For the item's location, enter the full path to your Python executable and the script. For example:
+    ```
+    C:\path\to\your\python.exe C:\path\to\your\project\script.py
+    ```
+5.  Click **Next**, give it a name like "Auto-spotify-pauser," and click **Finish**.
